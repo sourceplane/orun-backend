@@ -1,5 +1,11 @@
 # orun-backend
 
+<!-- orunbase:about:start -->
+> **From [Sourceplane](https://sourceplane.ai)**, the team behind [Orunbase](https://orunbase.com), the foundation for your software factory, and [orun](https://orun.dev/), platform discipline as code: standards, guardrails and pipelines written down as intent so coding agents work within them.
+>
+> [Orunbase baselines](https://orunbase.com/baselines/) · [orun on GitHub](https://github.com/sourceplane/orun)
+<!-- orunbase:about:end -->
+
 The cloud control plane for the [orun CLI](https://github.com/sourceplane/orun) — a policy-aware workflow compiler that turns CI/CD intents into executable plan DAGs.
 
 When multiple GitHub Actions runners execute `orun run <plan-id> --remote-state` concurrently, they use this backend to coordinate: claim jobs atomically, check dependency status, and report results without race conditions.
